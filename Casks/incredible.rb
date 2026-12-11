@@ -1,6 +1,6 @@
 cask "incredible" do
-  version "0.2.3"
-  sha256 "250cfaa1574ccfe0aba3bdea840fbf3f01f287064b1445c11427c132326326ee"
+  version "0.2.4"
+  sha256 "8a92e72ff009dbf1cbbe7f635da6e7c7f2efbde9a9c46a49625de1a4eb3653e9"
 
   url "https://updates.useincredible.com/#{version}/incredible-#{version}-macos.dmg"
   name "Incredible"
