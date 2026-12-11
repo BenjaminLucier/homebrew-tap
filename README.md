@@ -12,5 +12,4 @@ brew install BenjaminLucier/tap/<name>
 | `gauntlet` | formula | [A terminal trainer for Rust](https://github.com/BenjaminLucier/gauntlet) |
 | `incredible` | cask (macOS) | [Incredible, a personal everything app](https://useincredible.com) |
 
-The formulas are updated automatically by each project's release workflow. Incredible updates
-itself once installed.
+Each project's release updates its formula or cask. Incredible also updates itself once installed.
