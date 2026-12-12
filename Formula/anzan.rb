@@ -1,28 +1,28 @@
 class Anzan < Formula
   desc "Terminal trainer for mental math"
   homepage "https://github.com/BenjaminLucier/anzan"
-  version "0.2.0"
+  version "0.3.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.2.0/anzan-aarch64-apple-darwin.tar.gz"
-      sha256 "e8a13162620bbc8ab822ba7e0126a83b796f37a4f6d76467a0b74e064b16f490"
+      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.3.0/anzan-aarch64-apple-darwin.tar.gz"
+      sha256 "4dfd6644afa41d6974b441f31f335eeab5ae0cc055661ee752543e1d9baf04be"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.2.0/anzan-x86_64-apple-darwin.tar.gz"
-      sha256 "81799921fd8a48899162dd916fdc80fca5055e1f592ef8c6a0b070659eacf600"
+      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.3.0/anzan-x86_64-apple-darwin.tar.gz"
+      sha256 "802e74973f72457adc9794815e32fc5f699fade4ea62060d1fa006a8dcb7aad2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.2.0/anzan-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "39432e9c61c155e5ee59e9a78bce54b4dd0d52133ea03439aeea4788620c7163"
+      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.3.0/anzan-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "700f422bb779eedcb2fc379d367bd28336debb9163c4bfac7b53e45acc98e768"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.2.0/anzan-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9a15f3171f642dc7e0f2297c08f14c677d2b786f9c2938ab64915db9f799a805"
+      url "https://github.com/BenjaminLucier/anzan/releases/download/v0.3.0/anzan-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "470ec9cc2a79233804cd437b14abac0c6990c8a0b02bfe95d090f474f020a4de"
     end
   end
 
