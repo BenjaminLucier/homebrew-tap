@@ -1,8 +1,8 @@
 cask "incredible" do
-  version "0.2.5"
-  sha256 "6612ff975574d76cb494d4b6c167360d05775d751fba5de576e89904a48305de"
+  version "0.2.7"
+  sha256 "da591a34a30a83d213321f5b36b7fe3993abd2315269132a3664fd0e9f908501"
 
-  url "https://updates.useincredible.com/#{version}/incredible-#{version}-macos.dmg"
+  url "https://updates.incredible.tech/#{version}/incredible-#{version}-macos.dmg"
   name "Incredible"
   desc "Personal everything app: notes, tables, goals, fitness, flashcards and AI chat"
   homepage "https://useincredible.com/"
