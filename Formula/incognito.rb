@@ -1,28 +1,28 @@
 class Incognito < Formula
   desc "Detect and redact personal data in text"
   homepage "https://github.com/BenjaminLucier/incognito"
-  version "0.0.1"
+  version "0.0.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/incognito-cli-v0.0.1/incognito-aarch64-apple-darwin.tar.gz"
-      sha256 "579e8dec4d40d669b016a55c52711f590fe34eba4405fc5e13a97508fccf8981"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.2/incognito-aarch64-apple-darwin.tar.gz"
+      sha256 "b94f06bdbfdcc96d8ce928d4267f53eea568219123ff690ef7a89235e1011dc7"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/incognito-cli-v0.0.1/incognito-x86_64-apple-darwin.tar.gz"
-      sha256 "203b5237dd3e84240f542b6ef34c5ee2e10e5b914927d751d8276bef495c4b9e"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.2/incognito-x86_64-apple-darwin.tar.gz"
+      sha256 "7758263b8bc0845627adc8b9509afa22f5a911e3625fd405c2500a064cd20c90"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/incognito-cli-v0.0.1/incognito-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b7d3b039498285af42e349dfc01a361c8acf8e39a4dc79b1fe57e336047064cd"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.2/incognito-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "20de58b6966e76282279c5446f704ce3c0cf46016052c1267795c6935cd93496"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/incognito-cli-v0.0.1/incognito-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "499fad8b2048224c0d7dd106a89269e7cba0b97db77a4076f4c41dc9c445e401"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.2/incognito-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "0abd2a771a07a4ad4197a03e7f6d1e5d62e144e79b584833014e84a0975c86f9"
     end
   end
 
