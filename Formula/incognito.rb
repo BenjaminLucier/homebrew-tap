@@ -1,28 +1,28 @@
 class Incognito < Formula
   desc "Detect and redact personal data in text"
   homepage "https://github.com/BenjaminLucier/incognito"
-  version "0.0.3"
+  version "0.0.4"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.3/incognito-aarch64-apple-darwin.tar.gz"
-      sha256 "a51bf734ea33a364242e219b7601f4134f8f37ec0ef82a2763dc1ffb6135a562"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.4/incognito-aarch64-apple-darwin.tar.gz"
+      sha256 "035025a7c8014e45cb3b7d996a9a8fd128a73f012797ea5813952a418a17cecf"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.3/incognito-x86_64-apple-darwin.tar.gz"
-      sha256 "71c7a552b4a66cdb9e0f4c334e14f9bdd60d92957b1968a511384eeb21dff649"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.4/incognito-x86_64-apple-darwin.tar.gz"
+      sha256 "5705bde41d17f6ec513bb7cf79e02c7a0733672e2280cbe7c482a326b328151e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.3/incognito-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2d7b04ba8949e77a5116b9710ee8dfec9a994bfc87abdee433419c6cf590f9b9"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.4/incognito-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "79dfb6a63b007400e0cec3f20dffce16d2eaa130578ddb7ac923ba03ca58508c"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.3/incognito-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0757ec0c7b654d8352f17e2bddb3525a26349d2522b9d2cdbd8d0a09a6ac193e"
+      url "https://github.com/BenjaminLucier/incognito/releases/download/v0.0.4/incognito-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "a84c3e3f9f689b04106c1ac17206ea2b9f189d4282e05ad7258c18d23b86707f"
     end
   end
 
