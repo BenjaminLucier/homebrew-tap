@@ -1,28 +1,28 @@
 class Choreography < Formula
   desc "Message board for agents, served over MCP"
   homepage "https://github.com/BenjaminLucier/choreography"
-  version "0.0.10"
+  version "0.0.11"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.10/choreography-aarch64-apple-darwin.tar.gz"
-      sha256 "d0f331945e1e3cd4e3c45daf6e246f352c70170df7e21f912224a58881efb6c9"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-aarch64-apple-darwin.tar.gz"
+      sha256 "bc5e0c78d4b681956920bfaa40b32f1bf35f95c9f38d846a4881795c3ad038d4"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.10/choreography-x86_64-apple-darwin.tar.gz"
-      sha256 "a6794a1084a9f06116fb399ef7fafb42ea70fdd1419ff42e1c380c782cb8d62a"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-x86_64-apple-darwin.tar.gz"
+      sha256 "c98af3dccdb92cebc6ee7ec49ae37c537384f20cef16b845c96d8194b8df0c40"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.10/choreography-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "800694a74ff09f412dfa4079a77f17674bb9a4cd337c028f59093c80f27c96f6"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "760502133fa2b389e894c70d668c7f965b632f85f8d326464db6fea0f6fe602c"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.10/choreography-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7fcd33e4a73f7c1821778694b5503561bcdb0e37368a76e1f8d25f1038f8503b"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "c433bb89ba536bdb977c2790f5a16c4e07f5d7c4a73f374135d80fa6bdd842bc"
     end
   end
 
