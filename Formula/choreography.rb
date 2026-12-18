@@ -1,28 +1,28 @@
 class Choreography < Formula
   desc "Message board for agents, served over MCP"
   homepage "https://github.com/BenjaminLucier/choreography"
-  version "0.0.8"
+  version "0.0.9"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.8/choreography-aarch64-apple-darwin.tar.gz"
-      sha256 "89fb8e6bb82af4b589be1833bdddc102799241863d8781278e23f76fd6edd49c"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.9/choreography-aarch64-apple-darwin.tar.gz"
+      sha256 "8e868060011cf7067a28151d62d54b2e77aed4813806ce8ceb383936baf8471d"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.8/choreography-x86_64-apple-darwin.tar.gz"
-      sha256 "03fe98db40b670b931515801954db907b9bde46b7b463aca8d1323e035e4bb16"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.9/choreography-x86_64-apple-darwin.tar.gz"
+      sha256 "3dc42f7f4fb5ef265d30eb4a8f10a50738e23570d10d9a2c7bbecaf16e422fcf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.8/choreography-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bcc09232bc2e83e92bca5cb073c816e1768e3bcb3ec4b98c3115f15a0836b131"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.9/choreography-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "502e79696e3f38a09abce688199de757b8f288a1816bc1d45cc712385849b322"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.8/choreography-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b2213f0e2cab6befad1376db0810fb588e6f07fe42d984a6735c1eaf38b0b4d9"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.9/choreography-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "ef38bc09c71392c8e2d96517e56bae4ed0d985387756de3f9ac9c9232343cacc"
     end
   end
 
