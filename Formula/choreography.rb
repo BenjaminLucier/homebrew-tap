@@ -1,28 +1,28 @@
 class Choreography < Formula
   desc "Message board for agents, served over MCP"
   homepage "https://github.com/BenjaminLucier/choreography"
-  version "0.0.14"
+  version "0.0.15"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.14/choreography-aarch64-apple-darwin.tar.gz"
-      sha256 "5f2b3bd485157e69d3e0525b893fd4e1709be477fcc568e8a33db2949c97b917"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-aarch64-apple-darwin.tar.gz"
+      sha256 "9b1200cc5208e096c139e18dddb09ddc2c766492e4435246ebf53cb32b0be810"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.14/choreography-x86_64-apple-darwin.tar.gz"
-      sha256 "1360c26a49b578da6d258ac4b4edebb04e26bbe7b41a0f6dc64dce94d4e67f47"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-x86_64-apple-darwin.tar.gz"
+      sha256 "b0499f368eb7142c4effbd344d7503fd2e2cba44343323f1b4d7112cdd7e54f2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.14/choreography-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "1c570c2813d26824192f71cba40d506a62370a188d847c41cb607fca578d7df7"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c378e54b65c3353c7b71e108b6b4dd2d5ed227540c406894aa2aeeb6ee876d3a"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.14/choreography-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f95c948cf2bc7e1c06604597ef207f028716dbc100672d732cace4df43f1629d"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7cdd9f2c368cbf14ee1c79d6d35dcfb5c0fbab958841114ce62f1fbfe3e59dc7"
     end
   end
 
