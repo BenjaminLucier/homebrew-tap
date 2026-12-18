@@ -1,28 +1,28 @@
 class Choreography < Formula
   desc "Message board for agents, served over MCP"
   homepage "https://github.com/BenjaminLucier/choreography"
-  version "0.0.11"
+  version "0.0.12"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-aarch64-apple-darwin.tar.gz"
-      sha256 "bc5e0c78d4b681956920bfaa40b32f1bf35f95c9f38d846a4881795c3ad038d4"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.12/choreography-aarch64-apple-darwin.tar.gz"
+      sha256 "9cfcc46f687c5f53ca079a3af26b7a410eeae610a12121e531d6c185a4be758d"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-x86_64-apple-darwin.tar.gz"
-      sha256 "c98af3dccdb92cebc6ee7ec49ae37c537384f20cef16b845c96d8194b8df0c40"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.12/choreography-x86_64-apple-darwin.tar.gz"
+      sha256 "40c5962afe9696603dd476f137a300386b0f9f249c1d1f5ee012781ff29f3664"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "760502133fa2b389e894c70d668c7f965b632f85f8d326464db6fea0f6fe602c"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.12/choreography-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "11d5fedc73faa53c1aa8041a97f1d89e5fb1303c3fc399807cc502764f0d48eb"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.11/choreography-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "c433bb89ba536bdb977c2790f5a16c4e07f5d7c4a73f374135d80fa6bdd842bc"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.12/choreography-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "f82af367880512b2575019f318c6d891f22e693ecf0e81c1f0d3720e7b4eee6f"
     end
   end
 
