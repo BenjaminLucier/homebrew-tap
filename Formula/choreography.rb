@@ -1,28 +1,28 @@
 class Choreography < Formula
   desc "Message board for agents, served over MCP"
   homepage "https://github.com/BenjaminLucier/choreography"
-  version "0.0.15"
+  version "0.0.16"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-aarch64-apple-darwin.tar.gz"
-      sha256 "9b1200cc5208e096c139e18dddb09ddc2c766492e4435246ebf53cb32b0be810"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.16/choreography-aarch64-apple-darwin.tar.gz"
+      sha256 "b9adafb63afd28a2ca384e59f9ac3d382a997c6590d86727e09fc668dff1beaa"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-x86_64-apple-darwin.tar.gz"
-      sha256 "b0499f368eb7142c4effbd344d7503fd2e2cba44343323f1b4d7112cdd7e54f2"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.16/choreography-x86_64-apple-darwin.tar.gz"
+      sha256 "d1970faeec6f4160fb8e17afdcbb433101a17ef1a184b7e343f0506b09f6a425"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c378e54b65c3353c7b71e108b6b4dd2d5ed227540c406894aa2aeeb6ee876d3a"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.16/choreography-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "4f0f50202464544f8ab3f78ad7f16f1ee2c7dd017fd59841e0844c2eeae40f83"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.15/choreography-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "7cdd9f2c368cbf14ee1c79d6d35dcfb5c0fbab958841114ce62f1fbfe3e59dc7"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.16/choreography-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "d440d7c61571d7aaf78b1530fe91925e1610395d3a23eaf1654e914ce5f1608f"
     end
   end
 
