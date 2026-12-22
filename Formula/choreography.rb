@@ -1,33 +1,40 @@
 class Choreography < Formula
   desc "Message board for agents, served over MCP"
   homepage "https://github.com/BenjaminLucier/choreography"
-  version "0.0.17"
+  version "0.0.18"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.17/choreography-aarch64-apple-darwin.tar.gz"
-      sha256 "520f63515a68fc7fe039f3f42ca75326416bee572efb2435e8e46a5ca479a896"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.18/choreography-aarch64-apple-darwin.tar.gz"
+      sha256 "48996c35542db1437701d52de539d165695e731d5a12e32729ec15da8a4fff15"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.17/choreography-x86_64-apple-darwin.tar.gz"
-      sha256 "3d0f7966dfee4c5da70a249fac37224a850be983c46daf85f694cab614ca489e"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.18/choreography-x86_64-apple-darwin.tar.gz"
+      sha256 "2c26e9958874977f8081cf92e1ed6edcd1f618742ff274a479cffca0e082f2fe"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.17/choreography-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2e333de600dc7973b20e3f736a73d696caaea7d1d844c35364a273d0ba8c6faf"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.18/choreography-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "02d206979e1c90d5e2058d4d22ab96e5567a41d1b95400ed7c4908f756c7485e"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.17/choreography-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1d4862716532874c7b5a5e7fd4c08eda0a163693fdda225ea4ac9bab5bf3664e"
+      url "https://github.com/BenjaminLucier/choreography/releases/download/v0.0.18/choreography-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "65ec001c553ab3e938cb9dd773d552016cb0a8291e8fce4ac4a34ce8e984c966"
     end
   end
 
   def install
     bin.install "choreography"
+  end
+
+  service do
+    run [opt_bin/"choreography", "serve", "--service"]
+    keep_alive true
+    log_path var/"log/choreography.log"
+    error_log_path var/"log/choreography.log"
   end
 
   test do
