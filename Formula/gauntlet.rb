@@ -1,28 +1,28 @@
 class Gauntlet < Formula
   desc "128 Rust practice problems, from knowing Rust to being fluent in it"
   homepage "https://github.com/BenjaminLucier/gauntlet"
-  version "0.2.3"
+  version "0.2.4"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.3/gauntlet-aarch64-apple-darwin.tar.gz"
-      sha256 "9b2cb8e8956184ddb3c15b07e3a47cbff5ed3c1fe6a376e5d85e626c275cd1f6"
+      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.4/gauntlet-aarch64-apple-darwin.tar.gz"
+      sha256 "fc48ba6f08309c6db70a959e787434c18274a4d0678f61479e8f008c5d2f8e13"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.3/gauntlet-x86_64-apple-darwin.tar.gz"
-      sha256 "e77cb12921d25e9002dfc033485a956d4e7ec6f246b2a5404237d94f98321263"
+      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.4/gauntlet-x86_64-apple-darwin.tar.gz"
+      sha256 "ff0d49ac4ad3e2f46310323f4c9075a23193315e5c4a0573a41ef45f1c0e8f55"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.3/gauntlet-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "bdce2f45a8e66e1782c7f264226ef7ccf28a4f2895badf50a3a00bfca4a5d5e2"
+      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.4/gauntlet-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d85f375f06c9f370651ab660ab41a5d3175e937aeff1d50a83fe9d9ccab1e29c"
     end
     on_intel do
-      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.3/gauntlet-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "492d5f66e3f7ddfb1361c090320623eadcc959df02a713723afb72d40e5504bf"
+      url "https://github.com/BenjaminLucier/gauntlet/releases/download/v0.2.4/gauntlet-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "11ed775243387d1facc7013a42506558681af277983c86aca4f2321ccf63ad09"
     end
   end
 
